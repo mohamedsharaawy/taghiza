@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تجهيزة — دليل تجهيز المكتب والدراسة بأقل فلوس</title>
+<meta name="description" content="مراجعات قصيرة لأدوات المكتب والدراسة اللي بتفرق فعلاً: ستاند لابتوب، ماوس، كيبورد، مايك، باور بانك. بنختار القطعة، بنقول ليه، ونسيبك تختار منين تشتريها.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F8F5F0;
+    --paper-2:#F1ECE4;
+    --ink:#161412;
+    --ink-2:#4A453F;
+    --line:#DED6CA;
+    --accent:#B34A1E;
+    --accent-ink:#8E3A16;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+
+  /* disclosure strip */
+  .strip{
+    background:var(--ink);
+    color:#EDE7DD;
+    font-size:13.5px;
+    letter-spacing:.1px;
+  }
+  .strip .wrap{display:flex;gap:10px;align-items:center;padding:9px 22px;flex-wrap:wrap}
+  .strip b{color:#fff;font-weight:700}
+
+  /* header */
+  header{padding:26px 0 8px}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .brand{display:flex;align-items:baseline;gap:10px}
+  .brand .mark{
+    font-size:27px;font-weight:800;letter-spacing:-.4px;
+  }
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;transform:translateY(-8px)}
+  .brand .sub{font-size:13px;color:var(--ink-2)}
+  nav{display:flex;gap:20px;font-size:14.5px}
+  nav a{text-decoration:none;color:var(--ink-2);border-bottom:1px solid transparent;padding-bottom:2px}
+  nav a:hover{color:var(--ink);border-color:var(--accent)}
+
+  /* hero */
+  .hero{padding:44px 0 38px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.45fr .85fr;gap:48px;align-items:end}
+  .kicker{
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-ink);font-weight:700;margin:0 0 14px;
+  }
+  h1{
+    font-size:clamp(32px,5.2vw,54px);
+    line-height:1.18;margin:0 0 16px;font-weight:800;letter-spacing:-.6px;
+    max-width:16ch;
+  }
+  .lede{font-size:18px;color:var(--ink-2);max-width:56ch;margin:0}
+  .stats{display:flex;gap:34px;margin-top:30px;flex-wrap:wrap}
+  .stat{font-size:13.5px;color:var(--ink-2)}
+  .stat b{display:block;font-size:21px;color:var(--ink);font-weight:700;line-height:1.3}
+
+  .index-card{
+    border:1px solid var(--line);border-radius:14px;background:#fff;
+    padding:16px 18px 10px;align-self:end;
+  }
+  .index-label{
+    margin:0 0 10px;font-size:12px;letter-spacing:.14em;color:#9A9288;font-weight:700;
+  }
+  .index-card a{
+    display:flex;align-items:center;gap:12px;text-decoration:none;
+    padding:11px 0;border-top:1px solid var(--line);font-size:15px;color:var(--ink);
+  }
+  .index-card a:hover .it{color:var(--accent-ink)}
+  .index-card .in{font-size:12px;color:#9A9288;font-variant-numeric:tabular-nums}
+  .index-card .it{flex:1;font-weight:500}
+  .index-card .ia{color:var(--accent);font-size:14px}
+
+  /* sections */
+  section{padding:52px 0;border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:8px}
+  h2{font-size:clamp(23px,3vw,31px);margin:0;font-weight:800;letter-spacing:-.3px}
+  .num{
+    font-size:12px;font-weight:700;color:var(--accent-ink);
+    border:1px solid var(--accent);border-radius:999px;padding:3px 11px;white-space:nowrap;
+  }
+  .sec-note{color:var(--ink-2);font-size:15.5px;max-width:62ch;margin:12px 0 30px}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 20px 18px;
+    display:flex;flex-direction:column;gap:10px;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(22,20,18,.07)}
+  .card .top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .card h3{font-size:18.5px;margin:0;font-weight:700;line-height:1.35}
+  .idx{
+    font-size:12px;font-weight:700;color:#9A9288;
+    font-variant-numeric:tabular-nums;flex:0 0 auto;padding-top:3px;
+  }
+  .card p{margin:0;color:var(--ink-2);font-size:15.5px}
+  .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:2px}
+  .tag{
+    font-size:12px;color:var(--ink-2);background:var(--paper-2);
+    border-radius:999px;padding:3px 10px;
+  }
+  .cta{
+    margin-top:auto;padding-top:12px;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:#fff;text-decoration:none;
+    font-size:14.5px;font-weight:700;
+    padding:9px 16px;border-radius:9px;
+  }
+  .btn:hover{background:var(--accent)}
+  .btn span{font-size:15px}
+
+  /* criteria */
+  .crit{display:grid;grid-template-columns:repeat(2,1fr);gap:0 34px}
+  .crit div{padding:18px 0;border-top:1px solid var(--line)}
+  .crit h4{margin:0 0 4px;font-size:16.5px;font-weight:700}
+  .crit p{margin:0;color:var(--ink-2);font-size:15px}
+
+  /* footer */
+  footer{padding:38px 0 54px;color:var(--ink-2);font-size:14.5px}
+  .foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .foot-grid p{margin:0;max-width:58ch}
+  .fine{font-size:12.5px;color:#7C756C;margin-top:22px}
+
+  @media (max-width:720px){
+    .grid,.crit{grid-template-columns:1fr}
+    nav{display:none}
+    .hero{padding:32px 0 26px}
+    .hero-grid{grid-template-columns:1fr;gap:28px}
+    .index-card{display:none}
+    section{padding:40px 0}
+    .stats{gap:24px}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <b>إفصاح:</b>
+    <span>الصفحة دي فيها روابط أفلييت. لو اشتريت من خلالها، بناخد عمولة من المتجر من غير ما السعر يزيد عليك.</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <span class="mark">تجهيزة</span><span class="dot"></span>
+      <span class="sub">دليل تجهيز المكتب والدراسة</span>
+    </div>
+    <nav>
+      <a href="#desk">على المكتب</a>
+      <a href="#sound">صوت وصورة</a>
+      <a href="#power">كهربا وتنظيم</a>
+      <a href="#how">إزاي بنختار</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">دليل شراء مختصر</p>
+      <h1>جهّز مكتبك بأقل فلوس ممكنة</h1>
+      <p class="lede">
+        مش كل قطعة بتتباع باسم «للمبرمجين» أو «للطلبة» بتفرق فعلاً. هنا بنختار الأدوات اللي بتغيّر في يومك من اللابتوب،
+        ونقول كل واحدة بتعمل إيه ومتى مش تستاهل فلوسها.
+      </p>
+      <div class="stats">
+        <div class="stat"><b>11</b> قطعة مختارة</div>
+        <div class="stat"><b>3</b> مجموعات</div>
+        <div class="stat"><b>4</b> معايير للاختيار</div>
+      </div>
+    </div>
+
+    <aside class="index-card" aria-label="فهرس الصفحة">
+      <p class="index-label">الفهرس</p>
+      <a href="#desk"><span class="in">01</span><span class="it">أساسيات على المكتب</span><span class="ia">←</span></a>
+      <a href="#sound"><span class="in">02</span><span class="it">صوت وصورة من غير استوديو</span><span class="ia">←</span></a>
+      <a href="#power"><span class="in">03</span><span class="it">كهربا وتنظيم</span><span class="ia">←</span></a>
+      <a href="#how"><span class="in">04</span><span class="it">إزاي بنختار</span><span class="ia">←</span></a>
+    </aside>
+  </div>
+</div>
+
+<section id="desk">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>أساسيات على المكتب</h2>
+      <span class="num">المجموعة 1</span>
+    </div>
+    <p class="sec-note">
+      أول أربع قطع بتفرق في وضع الجسم وسرعة الشغل. لو هتشتري حاجة واحدة بس، خدها من هنا.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <div class="top"><h3>ستاند لابتوب معدني قابل للتعديل</h3><span class="idx">01</span></div>
+        <p>يرفع الشاشة لمستوى نظرك، وده أرخص حل لوجع الرقبة والظهر بعد ساعات على اللابتوب.</p>
+        <div class="tags"><span class="tag">الأولوية الأولى</span><span class="tag">يفكّ ويتركب</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>ماوس سلكي خفيف</h3><span class="idx">02</span></div>
+        <p>السلكي أرخص وأدق، والبطارية مش هتخلص في نص شغلك. اللاسلكي يستاهل بس لو هتنقل كتير.</p>
+        <div class="tags"><span class="tag">أرخص من اللاسلكي</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>كيبورد ميكانيكي صغير</h3><span class="idx">03</span></div>
+        <p>من غير الأرقام الجانبية، فبيسيب مساحة للماوس ويخلي إيدك أقرب للشاشة. مناسب لو بتكتب كتير وبتنقل الماوس على طول.</p>
+        <div class="tags"><span class="tag">مساحة أكبر</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>هاب USB-C متعدد المنافذ</h3><span class="idx">04</span></div>
+        <p>لابتوب بمنفذين بس؟ الهاب بيخليك توصّل شاشة وفلاشة والشاحن في نفس الوقت.</p>
+        <div class="tags"><span class="tag">لو لابتوبك حديث</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="sound">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>صوت وصورة من غير استوديو</h2>
+      <span class="num">المجموعة 2</span>
+    </div>
+    <p class="sec-note">
+      لو بتسجل شرح أو بتذاكر أونلاين، الصوت الواضح أهم من الكاميرا. الأربع قطع دي بتتكلف أقل من موبايل.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <div class="top"><h3>مايك USB للكمبيوتر</h3><span class="idx">05</span></div>
+        <p>الفرق بينه وبين مايك اللابتوب مسموع من أول تسجيل، وأهم قطعة لو محتوى صوتك جزء منه.</p>
+        <div class="tags"><span class="tag">أهم قطعة في المجموعة</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>سماعة أذن سلكية</h3><span class="idx">06</span></div>
+        <p>أرخص وأخف من اللاسلكي، وبتشتغل ساعات من غير شحن. للمكالمات والمحاضرات الطويلة.</p>
+        <div class="tags"><span class="tag">بديل رخيص</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>رينج لايت صغير</h3><span class="idx">07</span></div>
+        <p>إضاءة ثابتة في وشك طول اليوم، من غير ما تستنى الشمس أو تقعد جنب الشباك.</p>
+        <div class="tags"><span class="tag">للفيديو والمكالمات</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>ستاند موبايل على المكتب</h3><span class="idx">08</span></div>
+        <p>يخلي الموبايل كاميرا تانية أو شاشة إشعارات، وبيسيب إيديك للشغل.</p>
+        <div class="tags"><span class="tag">رخيص</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="power">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>كهربا وتنظيم</h2>
+      <span class="num">المجموعة 3</span>
+    </div>
+    <p class="sec-note">
+      الحاجات اللي مش بتاخد بالك منها، وبتحل مشاكل بتتكرر كل يوم.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <div class="top"><h3>باور بانك 20000 مللي أمبير</h3><span class="idx">09</span></div>
+        <p>يوم شغل كامل بره البيت من غير ما تدور على بريزة.</p>
+        <div class="tags"><span class="tag">للشغل بره</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>مشترك كهربا بكابل طويل</h3><span class="idx">10</span></div>
+        <p>يوصل الكهربا للمكتب من غير سلك زيادة في نص الأوضة.</p>
+        <div class="tags"><span class="tag">حل سريع</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+
+      <article class="card">
+        <div class="top"><h3>منظّم كابلات لاصق</h3><span class="idx">11</span></div>
+        <p>أرخص حاجة في الصفحة، وأكبر فرق في شكل المكتب.</p>
+        <div class="tags"><span class="tag">أرخص قطعة</span></div>
+        <div class="cta"><a class="btn" href="#ضع-رابط-الأفلييت-هنا">شوف السعر الحالي <span>←</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>إزاي بنختار</h2>
+    </div>
+    <p class="sec-note">
+      مفيش قطعة بتدخل الصفحة قبل ما تعدّي الأربع معايير دول.
+    </p>
+    <div class="crit">
+      <div>
+        <h4>السعر مقابل الاستخدام</h4>
+        <p>بنختار أرخص حاجة تعمل الشغل، مش أرخص حاجة موجودة.</p>
+      </div>
+      <div>
+        <h4>متوفرة في مصر</h4>
+        <p>كل قطعة ليها بديل بيوصل في أيام، مش شهر، ومفيش شراء محتاج بطاقة دولية.</p>
+      </div>
+      <div>
+        <h4>ضمان وقطع غيار</h4>
+        <p>بنبعد عن اللي ملهوش وكيل أو بديل لو باظ.</p>
+      </div>
+      <div>
+        <h4>عيوب مكتوبة</h4>
+        <p>كل قطعة بنكتب عيبها، لأن كل حاجة ليها عيب.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <p>
+        <b>تجهيزة</b> — دليل مختصر لأدوات المكتب والدراسة. بنكتب رأينا، والاختيار النهائي ليك.
+      </p>
+      <p>
+        الأسعار والعروض بتتغير كل يوم، فبنحيلك لصفحة المتجر تشوف السعر الحالي قبل ما تشتري.
+      </p>
+    </div>
+    <p class="fine">
+      إفصاح الأفلييت: الروابط في الصفحة دي روابط تسويق بالعمولة. إحنا بناخد عمولة صغيرة من المتجر لو تم شراء عن طريقها، والسعر اللي بتدفعه هو نفسه.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
